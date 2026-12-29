@@ -1,0 +1,15 @@
+{
+"00/0e": "Heartbeat/Log Message",
+"03/0e": "Emergency Stop",
+"03/1c": "Date and Time Set",
+"03/20": "Send GPS To Flyc",
+"03/43": "OSD General Data Get",
+"03/44": "OSD Home Point Get",
+"03/53": "FlyC Vis Avoidance Param Get",
+"03/80": "Navigation Mode Set",
+"03/8a": "Miss. HotPoint: Start With Info",
+"03/8e": "App Joystick Data",
+"03/da": "FlyC Detection",
+"04/05": "Gimbal Params Get",
+"04/0c": "Gimbal Ext Ctrl Accel"
+}

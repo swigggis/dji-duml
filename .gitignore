@@ -1,0 +1,14 @@
+# Captures contain GPS + serial numbers — never commit them
+*.duml
+*.h265
+*.h26x
+*.mp4
+*.png
+aufnahmen/
+rc-kennung.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
